@@ -366,3 +366,8 @@
   margin-left: 100px;
   z-index: 9999;
 }
+.button,
+.button-back {
+  opacity: 1;
+  translate: 0 0;
+}
